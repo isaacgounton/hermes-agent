@@ -1,5 +1,6 @@
 name: anaella
 title: Anaella
+image: https://raw.githubusercontent.com/dahoai/anaella/729c62285b98b76eeb0f775c278c3303115f9abe/hermes/assets/icon.png
 repo: https://github.com/dahoai/anaella-agent-plugin
 sha: 729c62285b98b76eeb0f775c278c3303115f9abe
 subdir: hermes
